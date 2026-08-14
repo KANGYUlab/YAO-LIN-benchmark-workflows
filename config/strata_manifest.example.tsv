@@ -1,0 +1,21 @@
+# Example only: two columns, stratum label and absolute BED path.
+# Generate an active manifest after producing the available BED files:
+# python3 scripts/build_strata_manifest.py \
+#   --root /path/to/results/stratifications_build \
+#   --benchmark /path/to/results/benchmark/final/YAO-LIN.benchmark.bed \
+#   --output config/strata_manifest.tsv
+#
+# Commented examples follow. workflow/08 refuses a manifest with no active rows.
+#
+# Genome-wide	/path/to/results/benchmark/final/YAO-LIN.benchmark.bed
+# SegDups	/path/to/results/stratifications_build/segdups/SegDups.bed
+# segdups_gt10kb	/path/to/results/stratifications_build/segdups/segdups_gt10kb.bed
+# alldifficultregions	/path/to/results/stratifications_build/difficult/alldifficultregions.bed
+# notinalldifficultregions	/path/to/results/stratifications_build/difficult/notinalldifficultregions.bed
+# gc_lt30	/path/to/results/stratifications_build/gc/gc_lt30.bed
+# gc_30to65	/path/to/results/stratifications_build/gc/gc_30to65.bed
+# gc_gt65	/path/to/results/stratifications_build/gc/gc_gt65.bed
+# chrX_PAR	/path/to/results/stratifications_build/par/chrX_PAR.bed
+# chrX_nonPAR	/path/to/results/stratifications_build/par/chrX_nonPAR.bed
+# chrY_PAR	/path/to/results/stratifications_build/par/chrY_PAR.bed
+# chrY_nonPAR	/path/to/results/stratifications_build/par/chrY_nonPAR.bed

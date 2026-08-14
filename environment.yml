@@ -1,0 +1,17 @@
+name: yao-lin-benchmark-workflows
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python>=3.9
+  - bedtools>=2.31
+  - samtools>=1.21
+  - bcftools>=1.21
+  - htslib>=1.21
+  - minimap2>=2.28
+  - pbmm2=26.2.0
+  - ivar>=1.4.4
+  - truvari>=5.4.0
+  - cnvkit>=0.9.14
+# Also required from their upstream distributions (not always on conda):
+# dipcall 0.3, hap.py 0.3.15, RTG Tools 3.13, transanno 0.4.5, iVar as above.

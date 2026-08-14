@@ -1,0 +1,39 @@
+category	software	version	notes
+benchmark	dipcall	0.3	default dipcall configuration
+alignment	BWA-MEM	0.7.19-r1273	Element UltraQ
+alignment	minimap2	2.28-r1221	HiFi/ONT for SAS-var and virtual-genome SV; assembly alignment
+alignment	pbmm2	26.2.0	HiFi preset for the reported benchmarking tables
+processing	SAMtools	1.21	alignment processing
+processing	BCFtools	1.21	consensus, merge and query utilities
+validation	SAMtools mpileup	1.23.1	version reported by the retained validation environment; no separate runtime log was archived
+validation	iVar	1.4.4	candidate-allele pileup reporting
+intervals	BEDTools	2.31.1	BED operations
+lift	Transanno	0.4.5	GIAB GRCh38→YAO chain/liftbed
+small_variant	Clair3	1.2.0	platform-specific models
+small_variant	DeepVariant	1.9.0	WGS, PACBIO and ONT_R104 models
+small_variant	Sentieon DNAscope	202503.03	short-read and LongRead workflows
+small_variant	DRAGEN	07.031.818.4.5.4	Element UltraQ
+small_variant	GATK HaplotypeCaller	4.1.2.0	Element UltraQ
+sv	DELLY	2.0.0	Element UltraQ
+sv	Manta	1.6.0	Element UltraQ
+sv	WHAM	1.7.0	Element UltraQ
+sv	cuteSV	2.1.3	HiFi and ONT
+sv	Sniffles2	2.7.0	HiFi and ONT
+sv	SVIM	2.0.0	HiFi and ONT
+sv	PBSV	2.11.0	HiFi
+evaluation	hap.py	0.3.15	RTG vcfeval engine
+evaluation	RTG Tools	3.13	vcfeval engine used by hap.py
+evaluation	Truvari	5.4.0	SV benchmarking
+evaluation	Merqury	1.3	k=21
+evaluation	meryl	1.3	trusted k-mer database; canonical 31-mer presence/absence sets
+evaluation	Mash	2.3	autosomal 31-mer MinHash reference distance
+evaluation	GQC	1.1.0	virtual-genome comparison
+graph	vg	1.69.0	giraffe and surject
+gcnv	CNVkit	0.9.14	gene-level direction analysis
+annotation	Liftoff	1.6.3	cross-genome RefSeq annotation
+utility	seqtk	1.5-r133	GC-content stratifications
+stratification	BISER	1.4	segmental-duplication detection (with sedef.smk)
+stratification	RepeatMasker	4.1.9	SD / low-complexity masking
+stratification	TRF	4.09	tandem / satellite annotations
+stratification	GEM mappability	1.315	l100_m2_e1 and l250_m0_e0 models
+stratification	BEDOPS	2.4.41	mappability BED conversion helper
