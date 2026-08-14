@@ -1,8 +1,5 @@
 # YAO–LIN benchmark workflows
 
-Code accompanying the manuscript *A diploid benchmark reveals widespread
-limitations of variant discovery in complex regions of the human genome*.
-
 This repository contains the custom scripts and workflow wrappers used to build
 the YAO–LIN benchmark and evaluate variant-calling methods. It focuses on the
 analysis steps specific to this study. Standard third-party procedures are
