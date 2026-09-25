@@ -17,7 +17,9 @@ from those external tools and not measurements from the manuscript.
 - Linux shell workflow requirements are separate; see the main README and
   `software_versions.tsv`. The full workflow includes external and commercial tools.
 - CI is configured for Ubuntu 24.04 and Windows Server 2022 with Python 3.9/3.12.
-  Configuration alone is not evidence of a successful run; check GitHub Actions.
+  All four combinations passed the core tests and demo in
+  [GitHub Actions run 36088927092](https://github.com/KANGYUlab/YAO-LIN-benchmark-workflows/actions/runs/36088927092)
+  for commit `7e05eeb`. Linux jobs also passed Bash syntax checks.
 
 Use a normal clone, or skip large Git LFS stratification downloads for the demo:
 
@@ -57,10 +59,10 @@ The `element.tsv`, `hifi.tsv` and `ont.tsv` fixtures use iVar-like column names.
 
 | Position | Candidate | Evidence | Expected outcome |
 | --- | --- | --- | --- |
-| 10 | A>C, GT 1|0 | Element 6/30 = 20% | Retained SNV, at the fraction threshold |
-| 20 | A>AT, GT 0|1 | HiFi 10/25 = 40% | Retained 1-bp insertion |
-| 30 | A>A followed by 50 T bases, GT 1|1 | ONT 30/40 = 75% | Retained SV at the 50-bp boundary |
-| 40 | A>G, GT 1|0 | Element 1/30 <20% | Removed |
+| 10 | A>C, GT 1&#124;0 | Element 6/30 = 20% | Retained SNV, at the fraction threshold |
+| 20 | A>AT, GT 0&#124;1 | HiFi 10/25 = 40% | Retained 1-bp insertion |
+| 30 | A>A followed by 50 T bases, GT 1&#124;1 | ONT 30/40 = 75% | Retained SV at the 50-bp boundary |
+| 40 | A>G, GT 1&#124;0 | Element 1/30 <20% | Removed |
 
 All retained alleles meet total depth >=20 in at least one platform. Evidence is
 not pooled across platforms. There are 3 retained records, with 1 SNV, 1 indel,

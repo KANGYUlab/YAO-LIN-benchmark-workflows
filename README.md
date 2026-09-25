@@ -65,7 +65,7 @@ already installed (network/download time excluded). See the
 [test record](docs/demo_test_record.json) for scope and hardware. The full production
 pipeline has additional requirements and was not run as part of this demo test.
 GitHub Actions checks core tests and the demo across the configured environments;
-consult actual run results before claiming those environments are validated.
+all four combinations passed in [run 36088927092](https://github.com/KANGYUlab/YAO-LIN-benchmark-workflows/actions/runs/36088927092) for commit `7e05eeb`.
 
 ## Quick start
 
