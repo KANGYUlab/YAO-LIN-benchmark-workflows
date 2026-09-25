@@ -1,0 +1,44 @@
+{
+  "passed": true,
+  "python": "3.12.14",
+  "os": "Windows-11-10.0.26200-SP0",
+  "machine": "AMD64",
+  "processor": "Intel64 Family 6 Model 151 Stepping 5, GenuineIntel",
+  "logical_cpus": 12,
+  "elapsed_seconds": 0.6420697000576183,
+  "steps": [
+    {
+      "script": "validate_benchmark_vcf.py",
+      "seconds": 0.1220138999633491,
+      "stdout": "",
+      "stderr": "records_in=4 records_out=3 alleles_out=3\n"
+    },
+    {
+      "script": "classify_benchmark_vcf.py",
+      "seconds": 0.10358120000455528,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "script": "partition_stratifications.py",
+      "seconds": 0.12068239995278418,
+      "stdout": "processed 1 strata; wrote 3 non-empty partitions\n",
+      "stderr": ""
+    },
+    {
+      "script": "extract_happy_metrics.py",
+      "seconds": 0.11901949997991323,
+      "stdout": "",
+      "stderr": ""
+    }
+  ],
+  "date": "2026-09-25",
+  "cpu_model": "Intel Core i5-12400F",
+  "physical_memory_gib": 31.82,
+  "environment_setup": {
+    "venv_setup_seconds": 0.2796000000089407,
+    "python": "3.12.14",
+    "scope": "venv --without-pip only; Python already installed; clone/network excluded"
+  },
+  "validation_scope": "Core regression tests, Git Bash syntax checks and synthetic demo; full production workflows not run."
+}

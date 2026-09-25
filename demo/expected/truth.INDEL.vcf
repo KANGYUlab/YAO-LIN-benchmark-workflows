@@ -1,0 +1,8 @@
+##fileformat=VCFv4.2
+##contig=<ID=toy,length=1000>
+##FORMAT=<ID=GT,Number=1,Type=String,Description="Genotype">
+##INFO=<ID=SASVAR_PLATFORM,Number=A,Type=String,Description="Platforms meeting DP and ALT-fraction thresholds">
+##INFO=<ID=SASVAR_ALT_DP,Number=A,Type=String,Description="Element|HiFi|ONT ALT depths">
+##INFO=<ID=SASVAR_TOTAL_DP,Number=A,Type=String,Description="Element|HiFi|ONT total depths">
+#CHROM	POS	ID	REF	ALT	QUAL	FILTER	INFO	FORMAT	SYNTHETIC
+toy	20	.	A	AT	.	PASS	SASVAR_PLATFORM=HiFi;SASVAR_ALT_DP=0|10|0;SASVAR_TOTAL_DP=0|25|0	GT	0|1

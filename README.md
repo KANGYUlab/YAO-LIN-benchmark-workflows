@@ -49,6 +49,24 @@ conda activate yao-lin-benchmark-workflows
 Commercial software and model bundles must be installed separately under their
 respective licences.
 
+## Reviewer demo and tested environment
+
+A small synthetic demo, fixed expected output files, installation instructions and
+measured timings are provided in [demo/README.md](demo/README.md).
+It requires only Python and runs without human data or commercial dependencies:
+
+```text
+python demo/run_demo.py --output demo-output
+```
+
+Local verification used Windows 11 build 26200 and Python 3.12.14. The demo passed
+in 0.642 seconds; clean virtual-environment setup took 0.280 seconds with Python
+already installed (network/download time excluded). See the
+[test record](docs/demo_test_record.json) for scope and hardware. The full production
+pipeline has additional requirements and was not run as part of this demo test.
+GitHub Actions checks core tests and the demo across the configured environments;
+all four combinations passed in [run 36088927092](https://github.com/KANGYUlab/YAO-LIN-benchmark-workflows/actions/runs/36088927092) for commit `7e05eeb`.
+
 ## Quick start
 
 Clone the repository and run the regression checks:

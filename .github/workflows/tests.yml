@@ -1,0 +1,27 @@
+name: Core tests and synthetic demo
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  test:
+    strategy:
+      matrix:
+        os: [ubuntu-24.04, windows-2022]
+        python: ['3.9', '3.12']
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          lfs: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - run: python tests/test_core.py
+      - run: python demo/run_demo.py --output demo-output
+      - if: runner.os == 'Linux'
+        run: bash tests/check_shell_syntax.sh
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: demo-${{ matrix.os }}-python-${{ matrix.python }}
+          path: demo-output/

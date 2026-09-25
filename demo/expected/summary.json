@@ -1,0 +1,81 @@
+{
+  "validated": [
+    [
+      10,
+      "C",
+      "1|0"
+    ],
+    [
+      20,
+      "AT",
+      "0|1"
+    ],
+    [
+      30,
+      "ATTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT",
+      "1|1"
+    ]
+  ],
+  "class_positions": {
+    "SNV": [
+      10
+    ],
+    "INDEL": [
+      20
+    ],
+    "SV": [
+      30
+    ],
+    "SMVR": [
+      10,
+      20
+    ]
+  },
+  "partitions": {
+    "Total": [
+      [
+        "toy",
+        20,
+        80
+      ]
+    ],
+    "GIAB-lifted": [
+      [
+        "toy",
+        20,
+        40
+      ]
+    ],
+    "YAO-only": [
+      [
+        "toy",
+        40,
+        80
+      ]
+    ]
+  },
+  "metrics": [
+    [
+      "SNP",
+      "*",
+      "8",
+      "2",
+      "7",
+      "1",
+      "0.875",
+      "0.8",
+      "0.8358208955"
+    ],
+    [
+      "INDEL",
+      "*",
+      "0",
+      "0",
+      "0",
+      "0",
+      "NA",
+      "NA",
+      "NA"
+    ]
+  ]
+}
